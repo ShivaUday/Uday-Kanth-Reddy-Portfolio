@@ -1,0 +1,15 @@
+﻿import React from 'react';
+import { motion } from 'framer-motion';
+import { MapPin, GraduationCap, BrainCircuit, Code2, Lightbulb, Sparkles } from 'lucide-react';
+const interests = [
+ {icon:BrainCircuit,title:'Artificial Intelligence',description:'Exploring machine learning and practical AI applications.'},
+ {icon:Code2,title:'Software Development',description:'Building useful applications and connecting models with software.'},
+ {icon:Lightbulb,title:'Problem Solving',description:'Learning through experimentation, projects and technical challenges.'}
+];
+export default function About(){return <section className="about-section" id="about"><div className="about-container">
+ <motion.div className="about-heading" initial={{opacity:0,y:25}} whileInView={{opacity:1,y:0}} viewport={{once:true}}><span className="section-eyebrow">01 / ABOUT ME</span><h2>A little about <span>me.</span></h2><p>The person behind the ideas, experiments and projects.</p></motion.div>
+ <div className="about-grid"><motion.div className="about-intro-card" initial={{opacity:0,x:-25}} whileInView={{opacity:1,x:0}} viewport={{once:true}}><div className="about-card-label"><Sparkles size={16}/> GET TO KNOW ME</div><h3>Hello! I'm <span>Uday Kanth Reddy.</span></h3><p>I'm pursuing a B.Tech in Computer Science and Engineering, specializing in Artificial Intelligence and Machine Learning at Alliance University, Bengaluru.</p><p>I enjoy working with Python, machine learning and software development to build practical solutions. My interests include intelligent applications, data-driven problem solving and connecting ML models with usable applications.</p><p>I value continuous learning and enjoy exploring technologies by applying them in projects and collaborative work.</p><div className="about-location"><MapPin size={18}/> Bengaluru, India</div></motion.div>
+ <motion.div className="about-side" initial={{opacity:0,x:25}} whileInView={{opacity:1,x:0}} viewport={{once:true}}><div className="about-photo-card"><img src="/images/uday.jpg" alt="Uday Kanth Reddy" className="about-photo"/><div className="about-photo-caption"><span>UDAY KANTH REDDY</span><p>Learning Â· Building Â· Growing</p></div></div><div className="about-info-card"><div className="info-icon"><GraduationCap size={24}/></div><span className="info-label">EDUCATION</span><h3>B.Tech CSE â€” AI & ML</h3><p>Alliance University, Bengaluru</p><div className="info-footer"><span>2023 â€“ 2027</span><span>CGPA: 7.0</span></div></div></motion.div></div>
+ <motion.div className="interests-section" initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} viewport={{once:true}}><div className="interests-heading"><span className="section-eyebrow">WHAT DRIVES ME</span><h3>Areas I love exploring.</h3></div><div className="interests-grid">{interests.map(({icon:Icon,title,description},i)=><motion.article className="interest-card" key={title} initial={{opacity:0,y:18}} whileInView={{opacity:1,y:0}} viewport={{once:true}} transition={{delay:i*.08}}><div className="interest-icon"><Icon size={23}/></div><h4>{title}</h4><p>{description}</p></motion.article>)}</div></motion.div>
+ </div></section>}
+

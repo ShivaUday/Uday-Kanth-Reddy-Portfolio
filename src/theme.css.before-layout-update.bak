@@ -1,0 +1,525 @@
+﻿/* =========================================
+   MOORAKA UDAY KANTH REDDY
+   WARM CREAM & CHOCOLATE THEME
+========================================= */
+
+:root {
+  --primary: #986B55;
+  --primary-dark: #49352D;
+  --primary-light: #EAD9CA;
+  --dark: #49352D;
+  --text: #59463C;
+  --muted: #806F64;
+  --background: #F7F0E9;
+  --white: #FFFCF8;
+  --sage: #F0E5DA;
+  --border: #E8DCD0;
+  color-scheme: light;
+}
+
+html {
+  background: #F7F0E9 !important;
+}
+
+body,
+#root,
+main {
+  background: #F7F0E9 !important;
+  color: #59463C !important;
+}
+
+main > section,
+#root main > section,
+#root .hero,
+#root .exp-section {
+  background: #F7F0E9 !important;
+  color: #59463C !important;
+}
+
+/* NAVBAR */
+#root .navbar {
+  background: rgba(255,252,248,.97) !important;
+  border: 1px solid #E8DCD0 !important;
+  box-shadow: 0 8px 28px rgba(73,53,45,.08) !important;
+}
+
+#root .navbar .logo,
+#root .navbar .nav-links a {
+  color: #49352D !important;
+}
+
+#root .navbar .logo span,
+#root .navbar .nav-links a:hover {
+  color: #986B55 !important;
+}
+
+#root .navbar .nav-contact {
+  background: #49352D !important;
+  color: #FFFCF8 !important;
+  border: 1px solid #49352D !important;
+}
+
+#root .navbar .nav-contact:hover {
+  background: #986B55 !important;
+  border-color: #986B55 !important;
+}
+
+/* HEADINGS AND TEXT */
+#root main section h1,
+#root main section h2,
+#root main section h3,
+#root main section h4 {
+  color: #49352D !important;
+}
+
+#root main section h1 span,
+#root main section h2 span,
+#root main section h3 span {
+  color: #986B55 !important;
+}
+
+#root main section p {
+  color: #806F64 !important;
+}
+
+#root .section-eyebrow {
+  color: #986B55 !important;
+  background: #F0E5DA !important;
+  border-color: #E8DCD0 !important;
+}
+
+/* HERO */
+#root .hero .availability {
+  background: #FFFCF8 !important;
+  color: #72513F !important;
+  border-color: #E8DCD0 !important;
+}
+
+#root .hero .hero-intro,
+#root .hero .highlight,
+#root .hero .scroll-indicator {
+  color: #986B55 !important;
+}
+
+#root .hero .hero-description {
+  color: #806F64 !important;
+}
+
+#root .hero .status-dot {
+  background: #986B55 !important;
+}
+
+#root .profile-card {
+  background: #FFFCF8 !important;
+  border: 1px solid #E8DCD0 !important;
+  box-shadow: 0 24px 60px rgba(73,53,45,.12) !important;
+}
+
+#root .profile-card-text span,
+#root .profile-card-bottom span {
+  color: #986B55 !important;
+}
+
+#root .profile-card-text h3 {
+  color: #49352D !important;
+}
+
+#root .profile-card-text p {
+  color: #806F64 !important;
+}
+
+#root .profile-avatar {
+  background: #F0E5DA !important;
+}
+
+#root .floating-shape,
+#root .floating-note {
+  background: #FFFCF8 !important;
+  color: #72513F !important;
+  border-color: #E8DCD0 !important;
+  box-shadow: 0 8px 25px rgba(73,53,45,.08) !important;
+}
+
+#root .orbit {
+  border-color: rgba(152,107,85,.22) !important;
+}
+
+/* BUTTONS */
+#root .primary-button {
+  background: #49352D !important;
+  color: #FFFCF8 !important;
+  border-color: #49352D !important;
+}
+
+#root .primary-button:hover {
+  background: #986B55 !important;
+  border-color: #986B55 !important;
+}
+
+#root .secondary-button {
+  background: #FFFCF8 !important;
+  color: #72513F !important;
+  border-color: #D8C2B0 !important;
+}
+
+#root .secondary-button:hover {
+  background: #F0E5DA !important;
+  color: #49352D !important;
+}
+
+/* ABOUT */
+#root .about-intro-card,
+#root .about-info-card,
+#root .interest-card {
+  background: #FFFCF8 !important;
+  color: #59463C !important;
+  border-color: #E8DCD0 !important;
+  box-shadow: 0 12px 32px rgba(73,53,45,.07) !important;
+}
+
+#root .about-intro-card h3,
+#root .about-info-card h3,
+#root .interest-card h4,
+#root .interests-heading h3 {
+  color: #49352D !important;
+}
+
+#root .about-intro-card p,
+#root .about-info-card p,
+#root .interest-card p {
+  color: #806F64 !important;
+}
+
+#root .about-location,
+#root .about-github-link {
+  color: #986B55 !important;
+}
+
+#root .about-photo-caption {
+  background: rgba(255,252,248,.97) !important;
+  color: #49352D !important;
+}
+
+#root .about-photo-caption p {
+  color: #986B55 !important;
+}
+
+/* SKILLS */
+#root .skills-banner,
+#root .skill-card {
+  background: #FFFCF8 !important;
+  background-image: none !important;
+  color: #59463C !important;
+  border-color: #E8DCD0 !important;
+  box-shadow: 0 12px 32px rgba(73,53,45,.07) !important;
+}
+
+#root .skill-card h3,
+#root .skills-banner h3 {
+  color: #49352D !important;
+}
+
+#root .skill-card p,
+#root .skills-banner p {
+  color: #806F64 !important;
+}
+
+#root .skill-number,
+#root .skill-subtitle,
+#root .banner-content > span {
+  color: #986B55 !important;
+}
+
+#root .skill-icon,
+#root .banner-icon {
+  background: #F0E5DA !important;
+  color: #72513F !important;
+  border-color: #E8DCD0 !important;
+}
+
+#root .skill-tags span {
+  background: #F0E5DA !important;
+  color: #72513F !important;
+  border-color: #E8DCD0 !important;
+}
+
+.skill-logo-item {
+  background: #F7F0E9 !important;
+  color: #72513F !important;
+  border-color: #E8DCD0 !important;
+}
+
+.skill-logo-item:hover {
+  background: #EAD9CA !important;
+}
+
+.skill-logo-fallback {
+  background: #EAD9CA !important;
+  color: #49352D !important;
+}
+
+/* PROJECTS */
+#root .project-card {
+  background: #FFFCF8 !important;
+  background-image: none !important;
+  color: #59463C !important;
+  border-color: #E8DCD0 !important;
+  box-shadow: 0 12px 32px rgba(73,53,45,.07) !important;
+}
+
+#root .project-card h3 {
+  color: #49352D !important;
+}
+
+#root .project-card p {
+  color: #806F64 !important;
+}
+
+#root .project-card-top > span,
+#root .project-card-body > small {
+  color: #986B55 !important;
+}
+
+#root .project-icon,
+#root .project-image-wrap {
+  background: #F0E5DA !important;
+  color: #72513F !important;
+}
+
+#root .project-tags span {
+  background: #F0E5DA !important;
+  color: #72513F !important;
+  border-color: #E8DCD0 !important;
+}
+
+#root .project-open {
+  color: #986B55 !important;
+}
+
+/* PROJECT MODAL */
+#root .modal-backdrop {
+  background: rgba(54,38,30,.60) !important;
+}
+
+#root .project-modal {
+  background: #FFFCF8 !important;
+  color: #59463C !important;
+  border-color: #E8DCD0 !important;
+  box-shadow: 0 25px 70px rgba(73,53,45,.20) !important;
+}
+
+#root .project-modal h3,
+#root .project-modal h4 {
+  color: #49352D !important;
+}
+
+#root .project-modal p {
+  color: #806F64 !important;
+}
+
+#root .modal-close,
+#root .modal-link {
+  background: #F0E5DA !important;
+  color: #72513F !important;
+  border-color: #E8DCD0 !important;
+}
+
+/* EDUCATION AND CERTIFICATIONS */
+#root .education-card,
+#root .credential-card {
+  background: #FFFCF8 !important;
+  background-image: none !important;
+  color: #59463C !important;
+  border-color: #E8DCD0 !important;
+  box-shadow: 0 12px 32px rgba(73,53,45,.07) !important;
+}
+
+#root .education-card h4,
+#root .credential-card h4 {
+  color: #49352D !important;
+}
+
+#root .education-card p,
+#root .credential-card p,
+#root .education-card .exp-date {
+  color: #806F64 !important;
+}
+
+#root .education-card strong {
+  color: #986B55 !important;
+}
+
+#root .exp-icon,
+#root .credential-icon {
+  background: #F0E5DA !important;
+  color: #72513F !important;
+  border-color: #E8DCD0 !important;
+}
+
+#root .credentials-note {
+  color: #806F64 !important;
+}
+
+/* CONTACT */
+#root .contact-info,
+#root .contact-cta {
+  background: #FFFCF8 !important;
+  background-image: none !important;
+  color: #59463C !important;
+  border-color: #E8DCD0 !important;
+  box-shadow: 0 12px 32px rgba(73,53,45,.07) !important;
+}
+
+#root .contact-info h3,
+#root .contact-cta h3 {
+  color: #49352D !important;
+}
+
+#root .contact-info p,
+#root .contact-cta p {
+  color: #806F64 !important;
+}
+
+#root .contact-detail {
+  background: #F7F0E9 !important;
+  color: #49352D !important;
+  border-color: #E8DCD0 !important;
+}
+
+#root .contact-detail strong {
+  color: #49352D !important;
+}
+
+#root .contact-detail small,
+#root .contact-socials > span {
+  color: #986B55 !important;
+}
+
+#root .contact-detail-icon {
+  background: #F0E5DA !important;
+  color: #72513F !important;
+}
+
+#root .contact-socials a {
+  background: #FFFCF8 !important;
+  color: #72513F !important;
+  border-color: #E8DCD0 !important;
+}
+
+#root .contact-socials a:hover {
+  background: #F0E5DA !important;
+  color: #49352D !important;
+}
+
+/* FOOTER */
+#root .site-footer {
+  background: #EAD9CA !important;
+  color: #49352D !important;
+  border-top: 1px solid #E8DCD0 !important;
+}
+
+/* SOFT SHADOWS AND HOVER */
+#root .skill-card:hover,
+#root .project-card:hover,
+#root .education-card:hover,
+#root .credential-card:hover,
+#root .interest-card:hover {
+  border-color: #C69A78 !important;
+  box-shadow: 0 18px 38px rgba(73,53,45,.14) !important;
+}
+
+/* INTERACTION SHINE */
+#root a:active,
+#root button:active {
+  box-shadow: 0 0 0 3px rgba(198,154,120,.25),
+              0 0 20px rgba(198,154,120,.20) !important;
+}
+
+/* MOBILE */
+@media (max-width: 720px) {
+  #root .navbar {
+    background: #FFFCF8 !important;
+  }
+}
+
+/* =====================================
+   VISIBLE PREMIUM SHADOWS
+===================================== */
+
+/* Navbar */
+#root .navbar {
+  box-shadow: 0 10px 30px rgba(73, 53, 45, 0.14),
+              0 3px 8px rgba(73, 53, 45, 0.07) !important;
+}
+
+/* Hero profile card */
+#root .profile-card {
+  box-shadow: 0 22px 55px rgba(73, 53, 45, 0.18),
+              0 6px 18px rgba(73, 53, 45, 0.09) !important;
+}
+
+/* All major cards */
+#root .about-intro-card,
+#root .about-info-card,
+#root .interest-card,
+#root .skill-card,
+#root .skills-banner,
+#root .project-card,
+#root .education-card,
+#root .credential-card,
+#root .contact-info,
+#root .contact-cta {
+  box-shadow: 0 12px 30px rgba(73, 53, 45, 0.12),
+              0 3px 9px rgba(73, 53, 45, 0.06) !important;
+  transition: transform 280ms ease,
+              box-shadow 280ms ease,
+              border-color 280ms ease !important;
+}
+
+/* Hover lift and stronger shadow */
+#root .about-intro-card:hover,
+#root .about-info-card:hover,
+#root .interest-card:hover,
+#root .skill-card:hover,
+#root .skills-banner:hover,
+#root .project-card:hover,
+#root .education-card:hover,
+#root .credential-card:hover,
+#root .contact-info:hover,
+#root .contact-cta:hover {
+  transform: translateY(-6px);
+  border-color: #C69A78 !important;
+  box-shadow: 0 22px 45px rgba(73, 53, 45, 0.19),
+              0 7px 16px rgba(73, 53, 45, 0.09) !important;
+}
+
+/* Buttons */
+#root .primary-button,
+#root .secondary-button,
+#root .nav-contact {
+  box-shadow: 0 6px 16px rgba(73, 53, 45, 0.15) !important;
+  transition: transform 220ms ease,
+              box-shadow 220ms ease,
+              background 220ms ease !important;
+}
+
+#root .primary-button:hover,
+#root .secondary-button:hover,
+#root .nav-contact:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(73, 53, 45, 0.23) !important;
+}
+
+/* Click shine */
+#root a:active,
+#root button:active {
+  transform: scale(0.97);
+  box-shadow: 0 0 0 4px rgba(198, 154, 120, 0.25),
+              0 0 25px rgba(198, 154, 120, 0.30) !important;
+}
+
+/* Image depth */
+#root .project-image-wrap {
+  box-shadow: inset 0 0 0 1px rgba(73, 53, 45, 0.08);
+}
+

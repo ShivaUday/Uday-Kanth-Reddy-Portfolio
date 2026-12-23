@@ -1,0 +1,196 @@
+﻿import React, { useState } from "react";
+import { motion, AnimatePresence } from "framer-motion";
+import {
+  ArrowUpRight, BrainCircuit, Leaf, Newspaper, Droplets,
+  Flame, X, ExternalLink, Sparkles
+} from "lucide-react";
+
+const projects = [
+  {
+    title: "Glow & Grace",
+    type: "FRONTEND WEB DEVELOPMENT",
+    icon: Sparkles,
+    image: "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=900&auto=format&fit=crop",
+    status: "Live Website",
+    desc: "A beauty and lifestyle website featuring an elegant interface and responsive web experience.",
+    details: "Glow & Grace is a deployed frontend website project. Explore the live website to see its design, pages and user experience.",
+    stack: ["React", "JavaScript", "CSS", "Responsive Web Design"],
+    liveUrl: "https://glow-and-grace-95fk.netlify.app/"
+  },
+  {
+    title: "Crop AI Portal",
+    type: "FULL-STACK AI APPLICATION",
+    icon: Leaf,
+    image: "https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=900&auto=format&fit=crop",
+    status: "Project",
+    desc: "An agricultural web application combining a React and TypeScript frontend with a Flask backend for crop prediction and AI consulting.",
+    details: "Built a full-stack application structure with REST endpoints connecting the frontend to machine-learning functionality. Used Python data tools to work with agricultural datasets.",
+    stack: ["Python", "Flask", "React", "TypeScript", "Scikit-learn", "Pandas"]
+  },
+  {
+    title: "MedExplain-AI",
+    type: "GENERATIVE AI APPLICATION",
+    icon: BrainCircuit,
+    image: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=900&auto=format&fit=crop",
+    status: "GitHub Project",
+    desc: "A multilingual GenAI-powered medical report summarization and explanation system.",
+    details: "MedExplain-AI focuses on making medical reports easier to understand through multilingual AI-powered explanations. Its described feature set includes clinical reference comparisons, questions to prepare for doctor consultations and medical reminders. See the repository for project documentation.",
+    stack: ["Generative AI", "Multilingual AI", "Medical Reports", "Clinical References"],
+    githubUrl: "https://github.com/ShivaUday/MedExplain-AI"
+  },
+  {
+    title: "Fake News Detection",
+    type: "MACHINE LEARNING",
+    icon: Newspaper,
+    image: "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=900&auto=format&fit=crop",
+    status: "Completed Project",
+    desc: "A machine-learning model using Naive Bayes to classify news articles as fake or genuine.",
+    details: "Worked with news datasets in Google Colab, trained the classifier and tested its ability to distinguish between fake and genuine news.",
+    stack: ["Python", "Naive Bayes", "Machine Learning", "Google Colab"]
+  },
+  {
+    title: "Automatic Plant Watering System",
+    type: "IOT & AUTOMATION",
+    icon: Droplets,
+    image: "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=900&auto=format&fit=crop",
+    status: "Hardware Project",
+    desc: "An automated plant-watering setup using an ESP32, soil-moisture sensor and water pump.",
+    details: "Programmed the sensor-driven logic and integrated the hardware components to automate watering based on soil moisture.",
+    stack: ["Python", "ESP32", "Sensors", "Automation"]
+  },
+  {
+    title: "Fire-Fighting Robot",
+    type: "ROBOTICS",
+    icon: Flame,
+    image: "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=900&auto=format&fit=crop",
+    status: "Hardware Project",
+    desc: "An Arduino-based robot designed to detect fire-related targets using sensors.",
+    details: "Assembled the robot and integrated Arduino control with sensor inputs for automated target detection.",
+    stack: ["Arduino", "Sensors", "Robotics"]
+  },
+  {
+    title: "NeuroFusion AI",
+    type: "DEEP LEARNING CONCEPT",
+    icon: BrainCircuit,
+    image: "https://images.unsplash.com/photo-1559757175-0eb30cd8c063?w=900&auto=format&fit=crop",
+    status: "Concept / Planned",
+    desc: "A proposed AI-assisted Alzheimer's screening concept using MRI images and clinical information.",
+    details: "The planned direction includes a CNN-based classifier and Grad-CAM visual explanations. This is a concept in planning, not a completed implementation.",
+    stack: ["Deep Learning", "MRI Analysis", "CNN", "Grad-CAM"]
+  }
+];
+
+export default function Projects() {
+  const [active, setActive] = useState(null);
+
+  return (
+    <section className="projects-section" id="projects">
+      <div className="projects-container">
+
+        <motion.div
+          className="projects-heading"
+          initial={{ opacity: 0, y: 25 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+        >
+          <span className="section-eyebrow">03 / SELECTED WORK</span>
+          <h2>Projects & <span>experiments.</span></h2>
+          <p>A selection of applications, machine-learning experiments and hands-on builds.</p>
+        </motion.div>
+
+        <div className="projects-grid">
+          {projects.map(({ title, type, icon: Icon, status, desc, stack, image }, i) => (
+            <motion.button
+              type="button"
+              className="project-card"
+              key={title}
+              onClick={() => setActive(projects[i])}
+              initial={{ opacity: 0, y: 25 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.12 }}
+              transition={{ delay: (i % 3) * 0.08 }}
+              whileHover={{ y: -5 }}
+            >
+              <div className="project-image-wrap">
+                <img src={image} alt={`${title} project preview`} loading="lazy" />
+                <span className="project-image-icon"><Icon size={23} /></span>
+              </div>
+
+              <div className="project-card-top">
+                <span>{type}</span>
+              </div>
+
+              <div className="project-card-body">
+                <small>{status}</small>
+                <h3>{title}</h3>
+                <p>{desc}</p>
+                <div className="project-tags">
+                  {stack.slice(0, 4).map(s => <span key={s}>{s}</span>)}
+                </div>
+              </div>
+
+              <div className="project-open">
+                View details <ArrowUpRight size={17} />
+              </div>
+            </motion.button>
+          ))}
+        </div>
+      </div>
+
+      <AnimatePresence>
+        {active && (
+          <motion.div
+            className="modal-backdrop"
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            onClick={() => setActive(null)}
+          >
+            <motion.div
+              className="project-modal"
+              initial={{ opacity: 0, y: 20, scale: 0.98 }}
+              animate={{ opacity: 1, y: 0, scale: 1 }}
+              exit={{ opacity: 0, y: 15 }}
+              onClick={e => e.stopPropagation()}
+            >
+              <button
+                className="modal-close"
+                onClick={() => setActive(null)}
+                aria-label="Close"
+              >
+                <X />
+              </button>
+
+              <span className="section-eyebrow">{active.type}</span>
+              <h3>{active.title}</h3>
+              <p>{active.details}</p>
+
+              <h4>Technologies & concepts</h4>
+              <div className="project-tags">
+                {active.stack.map(s => <span key={s}>{s}</span>)}
+              </div>
+
+              {active.liveUrl && (
+                <a href={active.liveUrl} target="_blank" rel="noreferrer" className="modal-link">
+                  Live Website <ExternalLink size={16} />
+                </a>
+              )}
+
+              {active.githubUrl && (
+                <a href={active.githubUrl} target="_blank" rel="noreferrer" className="modal-link">
+                  View GitHub Repository <ExternalLink size={16} />
+                </a>
+              )}
+
+              {!active.liveUrl && !active.githubUrl && (
+                <a href="https://github.com/ShivaUday" target="_blank" rel="noreferrer" className="modal-link">
+                  Visit GitHub Profile <ExternalLink size={16} />
+                </a>
+              )}
+            </motion.div>
+          </motion.div>
+        )}
+      </AnimatePresence>
+    </section>
+  );
+}
